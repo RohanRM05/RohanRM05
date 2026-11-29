@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Hi, I'm Rohan">
+  <rect width="860" height="200" rx="16" fill="#0B1120"/>
+  <rect x="40" y="44" width="6" height="112" rx="3" fill="#2563EB"/>
+  <text x="68" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#F8FAFC">Hi, I'm Rohan</text>
+  <text x="68" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#60A5FA">Computer Engineering student @ KTH Royal Institute of Technology</text>
+  <text x="68" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">IT Manager at THS International Reception · Web apps · Backends · Games</text>
+</svg>

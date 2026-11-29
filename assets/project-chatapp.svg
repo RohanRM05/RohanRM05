@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Chat App">
+  <rect x="0.5" y="0.5" width="419" height="199" rx="14" fill="#151F32" stroke="#2563EB" stroke-opacity="0.35"/>
+  <text x="28" y="50" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Chat App</text>
+  <text x="392" y="50" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#60A5FA">↗</text>
+  <text x="28" y="86" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">Real-time chat rooms: create a room, share the</text>
+  <text x="28" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">link and talk live with everyone in it.</text>
+  <rect x="28" y="150" width="78" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="67" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">Node.js</text>
+  <rect x="114" y="150" width="78" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="153" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">Express</text>
+  <rect x="200" y="150" width="94" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="247" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">Socket.IO</text>
+  <rect x="302" y="150" width="46" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="325" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">EJS</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="3D Maze Game">
+  <rect x="0.5" y="0.5" width="419" height="199" rx="14" fill="#151F32" stroke="#2563EB" stroke-opacity="0.35"/>
+  <text x="28" y="50" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">3D Maze Game</text>
+  <text x="392" y="50" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#60A5FA">↗</text>
+  <text x="28" y="86" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">A Unity game where you roll a ball through</text>
+  <text x="28" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">levels, fight enemies and try to reach the</text>
+  <text x="28" y="130" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">final level.</text>
+  <rect x="28" y="150" width="38" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="47" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">C#</text>
+  <rect x="74" y="150" width="62" height="26" rx="13" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.6"/>
+  <text x="105" y="168" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#60A5FA">Unity</text>
+</svg>
