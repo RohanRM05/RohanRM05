@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Rohan. Computer Engineering student at KTH Royal Institute of Technology">
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Minkumar. Computer Engineering student at KTH Royal Institute of Technology">
 </p>
 
 I study Computer Engineering at **KTH Royal Institute of Technology** (Systems Development and Digital Infrastructure) and work as **IT Manager at THS International Reception**. I like building software that real people use: web apps, backends and games.
