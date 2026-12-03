@@ -4,6 +4,10 @@
 
 I study Computer Engineering at **KTH Royal Institute of Technology** (Systems Development and Digital Infrastructure) and work as **IT Manager at THS International Reception**. I like building software that real people use: web apps, backends and games.
 
+## Currently
+
+I'm part of the student team that maintains the event booking platform for THS International Reception. I wrote a short [case study](https://github.com/RohanRM05/ths-international-reception-case-study) about a feature I worked on there, covering what I built, what I learned and how I used AI tools along the way.
+
 ## Featured projects
 
 <p align="center">
