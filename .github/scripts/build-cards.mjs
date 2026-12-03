@@ -1,13 +1,15 @@
 // Builds the profile images in assets/: header, project cards and language card.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Colours match GitHub's dark theme so the images blend into the profile page.
 const C = {
-  bg: "#0B1120",
-  card: "#151F32",
-  blue: "#2563EB",
-  light: "#60A5FA",
-  text: "#F8FAFC",
-  muted: "#94A3B8",
+  bg: "#0D1117",
+  card: "#161B22",
+  border: "#30363D",
+  blue: "#1F6FEB",
+  light: "#58A6FF",
+  text: "#E6EDF3",
+  muted: "#8B949E",
 };
 const FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif";
 const user = process.env.USERNAME;
@@ -56,13 +58,13 @@ for (const p of projects) {
   let x = 28;
   const tags = p.tags.map((t) => {
     const w = t.length * 8 + 22;
-    const out = `<rect x="${x}" y="150" width="${w}" height="26" rx="13" fill="${C.blue}" fill-opacity="0.18" stroke="${C.blue}" stroke-opacity="0.6"/>
+    const out = `<rect x="${x}" y="150" width="${w}" height="26" rx="13" fill="${C.blue}" fill-opacity="0.12" stroke="${C.blue}" stroke-opacity="0.35"/>
   <text x="${x + w / 2}" y="168" text-anchor="middle" font-family="${FONT}" font-size="13" font-weight="600" fill="${C.light}">${esc(t)}</text>`;
     x += w + 8;
     return out;
   }).join("\n  ");
   writeFileSync(`assets/${p.file}`, `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="${esc(p.title)}">
-  <rect x="0.5" y="0.5" width="419" height="199" rx="14" fill="${C.card}" stroke="${C.blue}" stroke-opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="419" height="199" rx="14" fill="${C.card}" stroke="${C.border}"/>
   <text x="28" y="50" font-family="${FONT}" font-size="22" font-weight="700" fill="${C.text}">${esc(p.title)}</text>
   <text x="392" y="50" text-anchor="end" font-family="${FONT}" font-size="20" fill="${C.light}">↗</text>
   ${lines.map((l, i) => `<text x="28" y="${86 + i * 22}" font-family="${FONT}" font-size="15" fill="${C.muted}">${esc(l)}</text>`).join("\n  ")}
@@ -79,7 +81,7 @@ for (const repo of repos) {
   const langs = await fetch(repo.languages_url, { headers }).then((r) => r.json());
   for (const [lang, bytes] of Object.entries(langs)) totals[lang] = (totals[lang] || 0) + bytes;
 }
-const shades = [C.blue, C.light, "#3B82F6", "#93C5FD", "#1D4ED8", "#BFDBFE"];
+const shades = [C.blue, C.light, "#388BFD", "#79C0FF", "#1158C7", "#A5D6FF"];
 const sum = Object.values(totals).reduce((a, b) => a + b, 0) || 1;
 const top = Object.entries(totals).sort((a, b) => b[1] - a[1]).slice(0, 6)
   .map(([name, bytes], i) => ({ name, pct: (bytes / sum) * 100, color: shades[i] }));
