@@ -1,10 +1,16 @@
 {
   "type": "normal",
-  "backgroundColor": "#0B1120",
-  "foregroundColor": "#F8FAFC",
-  "strongColor": "#60A5FA",
-  "weakColor": "#94A3B8",
-  "radarColor": "#2563EB",
+  "backgroundColor": "#0D1117",
+  "foregroundColor": "#E6EDF3",
+  "strongColor": "#58A6FF",
+  "weakColor": "#8B949E",
+  "radarColor": "#1F6FEB",
   "growingAnimation": true,
-  "contribColors": ["#151F32", "#1E3A8A", "#1D4ED8", "#2563EB", "#60A5FA"]
+  "contribColors": [
+    "#161B22",
+    "#0C2D6B",
+    "#1158C7",
+    "#1F6FEB",
+    "#58A6FF"
+  ]
 }
