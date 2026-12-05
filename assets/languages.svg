@@ -1,30 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" role="img" aria-label="Most used languages">
-  <rect width="860" height="290" rx="16" fill="#0D1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="326" viewBox="0 0 860 326" role="img" aria-label="Most used languages">
+  <rect width="860" height="326" rx="16" fill="#0D1117"/>
   <text x="40" y="50" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#E6EDF3">Most Used Languages</text>
   <text x="40" y="74" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8B949E">Measured across my public repositories</text>
   <circle cx="48" cy="100" r="6" fill="#1F6FEB"/>
   <text x="66" y="105" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">C#</text>
-  <text x="260" y="105" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">54.4%</text>
+  <text x="260" y="105" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">48.1%</text>
   <rect x="280" y="95" width="540" height="10" rx="5" fill="#161B22"/>
-  <rect x="280" y="95" width="293.9" height="10" rx="5" fill="#1F6FEB"/>
+  <rect x="280" y="95" width="259.9" height="10" rx="5" fill="#1F6FEB"/>
   <circle cx="48" cy="136" r="6" fill="#58A6FF"/>
   <text x="66" y="141" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Go</text>
-  <text x="260" y="141" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">17.2%</text>
+  <text x="260" y="141" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">15.9%</text>
   <rect x="280" y="131" width="540" height="10" rx="5" fill="#161B22"/>
-  <rect x="280" y="131" width="93.0" height="10" rx="5" fill="#58A6FF"/>
+  <rect x="280" y="131" width="85.7" height="10" rx="5" fill="#58A6FF"/>
   <circle cx="48" cy="172" r="6" fill="#388BFD"/>
-  <text x="66" y="177" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">CSS</text>
-  <text x="260" y="177" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">12.3%</text>
+  <text x="66" y="177" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">TypeScript</text>
+  <text x="260" y="177" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">10.9%</text>
   <rect x="280" y="167" width="540" height="10" rx="5" fill="#161B22"/>
-  <rect x="280" y="167" width="66.3" height="10" rx="5" fill="#388BFD"/>
+  <rect x="280" y="167" width="59.1" height="10" rx="5" fill="#388BFD"/>
   <circle cx="48" cy="208" r="6" fill="#79C0FF"/>
-  <text x="66" y="213" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">JavaScript</text>
-  <text x="260" y="213" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">10.7%</text>
+  <text x="66" y="213" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">CSS</text>
+  <text x="260" y="213" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">10.9%</text>
   <rect x="280" y="203" width="540" height="10" rx="5" fill="#161B22"/>
-  <rect x="280" y="203" width="57.8" height="10" rx="5" fill="#79C0FF"/>
+  <rect x="280" y="203" width="58.7" height="10" rx="5" fill="#79C0FF"/>
   <circle cx="48" cy="244" r="6" fill="#1158C7"/>
-  <text x="66" y="249" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">EJS</text>
-  <text x="260" y="249" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">5.3%</text>
+  <text x="66" y="249" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">JavaScript</text>
+  <text x="260" y="249" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">9.5%</text>
   <rect x="280" y="239" width="540" height="10" rx="5" fill="#161B22"/>
-  <rect x="280" y="239" width="28.9" height="10" rx="5" fill="#1158C7"/>
+  <rect x="280" y="239" width="51.2" height="10" rx="5" fill="#1158C7"/>
+  <circle cx="48" cy="280" r="6" fill="#A5D6FF"/>
+  <text x="66" y="285" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">EJS</text>
+  <text x="260" y="285" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#8B949E">4.7%</text>
+  <rect x="280" y="275" width="540" height="10" rx="5" fill="#161B22"/>
+  <rect x="280" y="275" width="25.5" height="10" rx="5" fill="#A5D6FF"/>
 </svg>
